@@ -19,6 +19,14 @@ The maze generator itself is a standalone, pip-installable package
 (`mazegen`) with no dependencies, so a later project can reuse it
 without taking any of this program's terminal code with it.
 
+![A maze being generated, solved and recoloured in the terminal](media/demo.gif)
+
+## See it in action
+
+| Kruskal, solved with BFS | Backtracker, solved with bidirectional A* | Recursive division, solved with BFS |
+|---|---|---|
+| ![Kruskal maze with blue walls](media/kruskal.png) | ![Backtracker maze with yellow walls](media/backtracker.png) | ![Recursive division maze with red walls](media/division.png) |
+
 ## Instructions
 
 To run the project it is required to have python 3.10 or newer. Run
